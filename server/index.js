@@ -8,7 +8,7 @@ import { db, getFullPortfolio, seedDatabase } from './db.js';
 import { hashPassword, requireAdmin, signToken, verifyPassword } from './auth.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const UPLOADS_DIR = path.join(__dirname, 'uploads');
+const UPLOADS_DIR = process.env.UPLOADS_DIR || path.join(__dirname, 'uploads');
 const DIST_DIR = path.resolve(__dirname, '..', 'dist');
 
 fs.mkdirSync(UPLOADS_DIR, { recursive: true });
