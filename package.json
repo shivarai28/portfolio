@@ -2,6 +2,26 @@
   "name": "shiva-rai-3d-portfolio",
   "version": "1.0.0",
   "private": true,
+  "description": "Personal portfolio for Shiva Rai with a database-backed admin CMS. React, Tailwind CSS, Express and node:sqlite.",
+  "author": "Shiva Rai <shivarai9098@gmail.com> (https://github.com/shivarai28)",
+  "license": "MIT",
+  "homepage": "https://github.com/shivarai28/portfolio#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/shivarai28/portfolio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shivarai28/portfolio/issues"
+  },
+  "keywords": [
+    "portfolio",
+    "react",
+    "vite",
+    "tailwindcss",
+    "express",
+    "sqlite",
+    "cms"
+  ],
   "type": "module",
   "engines": {
     "node": ">=22.12.0"
