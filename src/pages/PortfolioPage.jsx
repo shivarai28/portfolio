@@ -181,18 +181,18 @@ export default function PortfolioPage() {
 
   return (
     <div className="min-h-screen bg-[#09090b] text-zinc-100 py-8 sm:py-12 px-4 sm:px-6">
-      <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
         {/* LEFT SIDEBAR: Profile & Direct Recruiter Access */}
         <aside
           aria-label="Profile and contact details"
-          className="lg:col-span-4 lg:sticky lg:top-8 surface-panel rounded-3xl p-6 space-y-5"
+          className="md:col-span-5 lg:col-span-4 md:sticky md:top-8 surface-panel rounded-3xl p-6 space-y-5"
         >
-          <div className="flex lg:flex-col items-center lg:text-center gap-4">
+          <div className="flex md:flex-col items-center md:text-center gap-4">
             {profile.avatarUrl && (
               <img
                 src={profile.avatarUrl}
                 alt={profile.name}
-                className="w-20 h-20 lg:w-28 lg:h-28 rounded-3xl object-cover border border-white/15 shrink-0"
+                className="w-20 h-20 md:w-24 md:h-24 lg:w-28 lg:h-28 rounded-3xl object-cover border border-white/15 shrink-0"
               />
             )}
             <div className="space-y-1.5">
@@ -202,7 +202,7 @@ export default function PortfolioPage() {
               <p className="inline-block px-3 py-1 rounded-full text-xs font-medium bg-white/10 text-zinc-200 border border-white/10">
                 {profile.role}
               </p>
-              <div className="flex items-center lg:justify-center gap-1.5 text-[11px] font-mono text-emerald-300 pt-0.5">
+              <div className="flex items-center md:justify-center gap-1.5 text-[11px] font-mono text-emerald-300 pt-0.5">
                 <span
                   aria-hidden="true"
                   className="w-2 h-2 rounded-full bg-emerald-400"
@@ -292,7 +292,7 @@ export default function PortfolioPage() {
             </div>
           </div>
 
-          <div className="border-t border-white/10 pt-4 flex flex-wrap justify-center lg:justify-start gap-2">
+          <div className="border-t border-white/10 pt-4 flex flex-wrap justify-center md:justify-start gap-2">
             {socials.map((soc) => (
               <a
                 key={soc.id}
@@ -340,13 +340,13 @@ export default function PortfolioPage() {
         </aside>
 
         {/* RIGHT MAIN CONTENT CARD */}
-        <main className="lg:col-span-8 surface-panel rounded-3xl overflow-hidden">
+        <main className="md:col-span-7 lg:col-span-8 surface-panel rounded-3xl overflow-hidden">
           <div className="px-6 sm:px-8 pt-6 pb-4 border-b border-white/10 flex flex-wrap items-center justify-between gap-4">
             <h2 className="text-2xl sm:text-3xl font-display font-bold text-white">
               {activeTab === 'about'
                 ? 'About Me'
                 : activeTab === 'experience'
-                  ? 'Experience & Education'
+                  ? 'Experience'
                   : activeTab === 'projects'
                     ? 'Projects'
                     : 'Contact'}
@@ -355,7 +355,7 @@ export default function PortfolioPage() {
             <div
               role="tablist"
               aria-label="Portfolio sections"
-              className="flex flex-wrap gap-1.5 bg-black/35 p-1.5 rounded-2xl border border-white/10"
+              className="flex flex-wrap gap-1.5 bg-black/35 p-1.5 rounded-2xl border border-white/10 shrink-0"
             >
               {NAV_TABS.map((tab) => {
                 const active = activeTab === tab.id;
@@ -530,23 +530,23 @@ export default function PortfolioPage() {
 
             {/* EXPERIENCE & EDUCATION TAB */}
             {activeTab === 'experience' && (
-              <div className="space-y-10">
-                <section className="space-y-5">
+              <div className="space-y-6">
+                <section className="surface-card rounded-2xl p-5 sm:p-6 space-y-5">
                   <div className="flex items-center gap-3">
-                    <div className="w-9 h-9 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center text-white">
+                    <div className="w-9 h-9 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center text-white shrink-0">
                       <Briefcase className="w-4 h-4" aria-hidden="true" />
                     </div>
                     <h3 className="text-xl font-display font-bold text-white">
-                      Experience
+                      Work Experience
                     </h3>
                   </div>
 
-                  <div className="space-y-6 border-l border-white/15 pl-5 ml-4">
+                  <div className="space-y-6 border-l border-white/15 ml-[17.5px] pl-6">
                     {experience.map((exp) => (
                       <div key={exp.id} className="relative">
                         <span
                           aria-hidden="true"
-                          className="absolute -left-[25px] top-1.5 w-2.5 h-2.5 rounded-full bg-white"
+                          className="absolute -left-[24.5px] -translate-x-1/2 top-1.5 w-2.5 h-2.5 rounded-full bg-white ring-4 ring-[#16161a]"
                         />
                         <span className="text-xs font-mono text-zinc-400">
                           {exp.period}
@@ -563,9 +563,9 @@ export default function PortfolioPage() {
                   </div>
                 </section>
 
-                <section className="space-y-5">
+                <section className="surface-card rounded-2xl p-5 sm:p-6 space-y-5">
                   <div className="flex items-center gap-3">
-                    <div className="w-9 h-9 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center text-white">
+                    <div className="w-9 h-9 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center text-white shrink-0">
                       <GraduationCap className="w-4 h-4" aria-hidden="true" />
                     </div>
                     <h3 className="text-xl font-display font-bold text-white">
@@ -573,12 +573,12 @@ export default function PortfolioPage() {
                     </h3>
                   </div>
 
-                  <div className="space-y-6 border-l border-white/15 pl-5 ml-4">
+                  <div className="space-y-6 border-l border-white/15 ml-[17.5px] pl-6">
                     {education.map((edu) => (
                       <div key={edu.id} className="relative">
                         <span
                           aria-hidden="true"
-                          className="absolute -left-[25px] top-1.5 w-2.5 h-2.5 rounded-full bg-zinc-400"
+                          className="absolute -left-[24.5px] -translate-x-1/2 top-1.5 w-2.5 h-2.5 rounded-full bg-zinc-400 ring-4 ring-[#16161a]"
                         />
                         <span className="text-xs font-mono text-zinc-400">
                           {edu.period}
@@ -592,7 +592,7 @@ export default function PortfolioPage() {
                   </div>
                 </section>
 
-                <section className="space-y-3">
+                <section className="surface-card rounded-2xl p-5 sm:p-6 space-y-3">
                   <h3 className="text-lg font-display font-bold text-white">
                     Technical Skills
                   </h3>
