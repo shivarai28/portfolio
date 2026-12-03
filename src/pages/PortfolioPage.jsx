@@ -181,11 +181,11 @@ export default function PortfolioPage() {
 
   return (
     <div className="min-h-screen bg-[#09090b] text-zinc-100 py-8 sm:py-12 px-4 sm:px-6">
-      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-5 lg:gap-6 items-start">
         {/* LEFT SIDEBAR: Profile & Direct Recruiter Access */}
         <aside
           aria-label="Profile and contact details"
-          className="md:col-span-5 lg:col-span-4 md:sticky md:top-8 surface-panel rounded-3xl p-6 space-y-5"
+          className="md:col-span-4 md:sticky md:top-8 surface-panel rounded-3xl p-5 lg:p-6 space-y-5"
         >
           <div className="flex md:flex-col items-center md:text-center gap-4">
             {profile.avatarUrl && (
@@ -340,7 +340,7 @@ export default function PortfolioPage() {
         </aside>
 
         {/* RIGHT MAIN CONTENT CARD */}
-        <main className="md:col-span-7 lg:col-span-8 surface-panel rounded-3xl overflow-hidden">
+        <main className="md:col-span-8 surface-panel rounded-3xl overflow-hidden">
           <div className="px-6 sm:px-8 pt-6 pb-4 border-b border-white/10 flex flex-wrap items-center justify-between gap-4">
             <h2 className="text-2xl sm:text-3xl font-display font-bold text-white">
               {activeTab === 'about'
@@ -368,7 +368,7 @@ export default function PortfolioPage() {
                     aria-selected={active}
                     aria-controls={`panel-${tab.id}`}
                     onClick={() => setActiveTab(tab.id)}
-                    className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium transition-colors cursor-pointer ${
+                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-medium transition-colors cursor-pointer ${
                       active
                         ? 'bg-white text-zinc-950 font-semibold'
                         : 'text-zinc-400 hover:text-white'
