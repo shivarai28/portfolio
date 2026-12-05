@@ -15,6 +15,10 @@ no third-party CMS, no external database.
 [![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A522.13-5fa04e?logo=nodedotjs&logoColor=white)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+**Live:** https://shiva-rai-portfolio.onrender.com &nbsp;·&nbsp; **Admin:** https://shiva-rai-portfolio.onrender.com/admin
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/shivarai28/portfolio)
+
 </div>
 
 ---
@@ -178,7 +182,8 @@ uploaded files reset on every deploy.
 
 ## Deployment
 
-The app is a single Node service.
+The repo ships a `render.yaml` blueprint, so the live site can be recreated in one
+click from the button at the top of this file.
 
 1. Set `JWT_SECRET` (and optionally `ADMIN_PASSWORD`) in the host's environment.
 2. Attach a persistent volume and point `DATA_DIR` / `UPLOADS_DIR` at it.
@@ -194,7 +199,12 @@ The app is a single Node service.
    back to `index.html` for SPA routes), and expose `PORT`.
 
 This works as-is on Railway, Render, Fly.io, a VPS behind Nginx, or any container
-host that runs Node 22.
+host that runs Node 22.13+.
+
+> **Note on the free Render tier:** free web services sleep after 15 minutes of
+> inactivity and have an ephemeral filesystem, so CMS edits and uploaded files
+> reset on restart. The site itself always comes back with the content in
+> `server/seedData.js`. For durable edits, attach a paid disk or host on a VPS.
 
 ## Security notes
 
