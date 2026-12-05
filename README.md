@@ -12,7 +12,7 @@ no third-party CMS, no external database.
 [![Vite](https://img.shields.io/badge/Vite-6-646cff?logo=vite&logoColor=white)](https://vite.dev)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![Express](https://img.shields.io/badge/Express-4-000000?logo=express&logoColor=white)](https://expressjs.com)
-[![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A522.12-5fa04e?logo=nodedotjs&logoColor=white)](https://nodejs.org)
+[![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A522.13-5fa04e?logo=nodedotjs&logoColor=white)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 </div>
@@ -65,7 +65,7 @@ on `:5000`, so there is only one origin to think about.
 
 ### Prerequisites
 
-- **Node.js 22.12 or newer** — required for the built-in `node:sqlite` module.
+- **Node.js 22.13 or newer** — required for the built-in `node:sqlite` module.
 - npm (bundled with Node).
 
 ### Install and run
